@@ -1,0 +1,5 @@
+bus,charging_load_kw,system_min_voltage_pu,loss_increase_kw
+2,500,0.9127,3.04
+12,500,0.8871,88.54
+18,500,0.8590,122.38
+33,500,0.8851,99.61
